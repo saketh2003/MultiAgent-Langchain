@@ -1,4 +1,5 @@
-from src.tools.tools import web_search,scrape_url
+from src.pipelines.pipelines import run_research_pipeline
 
-results = scrape_url.invoke("https://www.youtube.com/watch?v=ZCtydx3sjDo")
-print(results)
+
+topic = "The impact of AI on the job market in 2026"
+run_research_pipeline(topic)
